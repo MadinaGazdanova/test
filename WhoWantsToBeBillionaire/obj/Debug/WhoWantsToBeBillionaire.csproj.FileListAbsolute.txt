@@ -1,0 +1,10 @@
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\bin\Debug\WhoWantsToBeBillionaire.exe.config
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\bin\Debug\WhoWantsToBeBillionaire.exe
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\bin\Debug\WhoWantsToBeBillionaire.pdb
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.csproj.AssemblyReference.cache
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.Form1.resources
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.Properties.Resources.resources
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.csproj.GenerateResource.cache
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.csproj.CoreCompileInputs.cache
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.exe
+C:\Users\madinagazdanova\source\repos\programs\ConsoleApp2\WhoWantsToBeBillionaire\WhoWantsToBeBillionaire\obj\Debug\WhoWantsToBeBillionaire.pdb
